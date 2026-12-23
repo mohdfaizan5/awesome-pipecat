@@ -15,6 +15,7 @@ https://docs.pipecat.ai/pipecat/learn/overview
 ## Good reads
 1. https://docs.pipecat.ai/pipecat/learn/overview
 
+https://flows.pipecat.ai/
 
 ## Good videos
 1. Official channel https://www.youtube.com/@DailyHQ/
@@ -28,9 +29,10 @@ https://docs.pipecat.ai/pipecat/learn/overview
 ## Telemetry
 
 |Name|Descrition|Link||
-|---|---|---|
-|Whisker||[no longer working]|
-|Whisker||[no longer working]|
+|---|---|---|---|
+|[https://github.com/pipecat-ai/tail](https://docs.pipecat.ai/api-reference/server/services/analytics/finchvox)|seriously good|||
+|https://github.com/pipecat-ai/tail||||
+|Whisker|s|[no longer working]||
 
 ## Advance stuff only.
 
